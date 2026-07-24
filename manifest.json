@@ -1,5 +1,6 @@
 {
   "background_color": "#ffffff",
+  "description": "UV INTERIO — premium wall panels, WPC louvers, UV sheets, chandeliers, lamps and designer lighting near Jain Honda, Alwar Road, Tijara, Rajasthan.",
   "dir": "ltr",
   "display": "standalone",
   "name": "uvinterio",
@@ -7,7 +8,20 @@
   "scope": "/",
   "short_name": "tijara",
   "start_url": "/",
-  "theme_color": "#111111"
-  "id": "uvinterio",
-  "description": "Premium interior panels, jhumars and home decor collections by UV INTERIO."
+  "theme_color": "#f8f8f8",
+  "icons": [
+    {
+      "src": "https://www.uvinterio.com/favicon.svg",
+      "type": "image/svg+xml",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "uvinterio"
 }
