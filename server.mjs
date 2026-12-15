@@ -166,7 +166,7 @@ function summary(){
 
 
 const types={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css',webp:'image/webp',svg:'image/svg+xml',woff:'font/woff',txt:'text/plain',xml:'application/xml'};
-const pub=new Set(['index.html','services.html','about.html','contact.html','atelier.js','atelier.css','atelier.svg','shop-config.js','guides.js','range.js','desk.html','desk.js','workflow.js','studio.js','amber.webp','studio.webp','showroom-wide.webp','showroom-interior.webp','showroom-front.webp','DMSans_400Regular.woff','DMSans_700Bold.woff','Fraunces_400Regular.woff','Fraunces_400Regular_Italic.woff','dm-sans-OFL.txt','fraunces-OFL.txt','robots.txt','sitemap.xml',...RANGE.map(p=>'design-'+p.id+'.html'),...RANGE.map(p=>p.image)]);
+const pub=new Set(['pay.js','gallery.js','edit-cover.webp',...Array.from({length:40},(_,i)=>'edit-'+Math.floor(i/10)+'-'+i%10+'.webp'),'index.html','services.html','about.html','contact.html','atelier.js','atelier.css','atelier.svg','shop-config.js','guides.js','range.js','desk.html','desk.js','workflow.js','studio.js','amber.webp','studio.webp','showroom-wide.webp','showroom-interior.webp','showroom-front.webp','DMSans_400Regular.woff','DMSans_700Bold.woff','Fraunces_400Regular.woff','Fraunces_400Regular_Italic.woff','dm-sans-OFL.txt','fraunces-OFL.txt','robots.txt','sitemap.xml',...RANGE.map(p=>'design-'+p.id+'.html'),...RANGE.map(p=>p.image)]);
 const buckets=new Map();
 function limit(ip){
  const t=Date.now(),b=buckets.get(ip)||[0,t];

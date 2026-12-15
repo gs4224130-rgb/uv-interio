@@ -10,6 +10,12 @@ The 62 entries include 26 fluted finishes, seven showroom chandeliers, six other
 
 When publishing the static version use a clean public build. The original repository's workflow uploads the whole checkout, including old archives and internal files. Review that workflow and remove unpublished material from the Pages artifact before merging. Never put credentials, private databases or customer records in a public folder or repository.
 
+## Living room gallery
+
+Open #designs for the 10,000 living room concepts. The gallery combines ten AI room settings, ten ceiling lights, ten tables and ten floor accents in the browser. The editor uses the same four choices and a reversible code mapping. Keep the order of the choices and the multiplier in gallery.js stable. The separate 62 collection entries still use range.js. The 16 ST concept images now have individual files.
+
+Customers can save rooms locally, download a JPEG, or prepare a WhatsApp enquiry about the room or one detail. For a forwarded enquiry, search the code, such as UV-10000. Confirm supplier options, actual photographs, price and timing with the customer before accepting a purchase. No room code creates an order or adjusts inventory.
+
 ## Local preview and tests
 
 Use Node.js 24 with the built-in SQLite module. No package installation is required.
