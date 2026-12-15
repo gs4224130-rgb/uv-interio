@@ -1,0 +1,6 @@
+.env
+.env.*
+*.db*
+*.sqlite*
+private/
+node_modules/

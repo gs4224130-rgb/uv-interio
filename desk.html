@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Showroom desk | UV Interio</title><link rel="stylesheet" href="atelier.css"></head><body><main class="pad support">
+<a class="tag" href="./">UV Interio · Storefront ↗</a><h1>Showroom desk</h1>
+<form id="login"><label>Staff access key<input type="password" autocomplete="off" required name="key" minlength="32"></label><button class="btn">Open desk</button></form>
+<div id="error" role="alert"></div><div id="desk" hidden><div class="flex"><button class="underline" id="refresh">Refresh</button><button class="underline" id="logout">Lock desk</button></div>
+<p id="totals"></p>
+<details><summary>Pickup stock and prices</summary><p>Use verified items only. Confirm the exact supplied model, units, terms, tax-inclusive rupee price and available quantity. Prices apply to pickup only. Active listings can receive reservations.</p><form id="stock">
+<label>Design<select id="sku"></select></label>
+<label>Approved price in ₹ per unit<input id="amount" type="number" min="1" max="10000000" required></label>
+<label>Available units, excluding reservations<input id="units" type="number" min="0" max="1000000" required></label>
+<label>Verified specifications and terms<textarea id="description" required minlength="9" maxlength="500"></textarea></label>
+<label><input id="active" type="checkbox"> Approved for pickup sales</label>
+<button class="btn spaced">Save listing</button></form></details>
+<details><summary>Support cases</summary><div id="care"></div></details><form id="builder" class="box" hidden></form><h3>Requests</h3><input type="search" id="filter" class="full spaced" placeholder="Name, product, reference or status" aria-label="Find requests">
+<div id="orders" class="stack"></div><details><summary>Recent activity</summary><div id="log"></div></details></div></main><script src="range.js"></script><script src="desk.js"></script></body></html>
